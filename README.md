@@ -4,13 +4,16 @@ Electronics and communication engineering graduate from Istanbul Technical Unive
 
 ## Selected projects
 
-- [Financial News Knowledge Graph](https://github.com/melisbyndr/selected-projects/tree/main/projects/financial-knowledge-graph) · A dated eBay CFO replay in Neo4j, with the prompt and a rules versus Qwen evaluation.
-- [CSI Breathing](https://github.com/melisbyndr/selected-projects/tree/main/projects/csi-breathing) · Contactless respiration sensing with ESP32-S3 and recording-level evaluation.
+- [Financial News Knowledge Graph](https://github.com/melisbyndr/selected-projects/tree/main/projects/financial-knowledge-graph) · Automated knowledge graph construction from financial news using NLP, extraction rules, and a local LLM.
+- [CSI Breathing](https://github.com/melisbyndr/selected-projects/tree/main/projects/csi-breathing) · Contactless respiration sensing with ESP32-S3 and recording-level evaluation. [Python replay](https://github.com/melisbyndr/CSI-Breathing-Datasets#run-the-replay-demo)
 - [Microwave Hyperthermia Optimization](https://github.com/melisbyndr/selected-projects/tree/main/projects/microwave-hyperthermia) · Physics-informed neural operators and particle swarm optimization for antenna tuning in simulation.
 
 [Open the portfolio](https://github.com/melisbyndr/selected-projects)
 
-## Code and demos
+## Publication
 
-- [CSI Breathing replay](https://github.com/melisbyndr/CSI-Breathing-Datasets#run-the-replay-demo) · Python package, synthetic sample, and evaluation.
-- [Go League Simulator](https://github.com/melisbyndr/Go_League_Sim) · Go REST API, SQLite persistence, and Monte Carlo season forecasts.
+- [Comparative Study of Particle Swarm Optimization Variants for Optimizing Antenna Feeding Parameters in Microwave Hyperthermia Treatment](https://doi.org/10.1109/ASYU71790.2026.11772328) · First author, IEEE ASYU 2026.
+
+## Learning projects
+
+- [Go League Simulator](https://github.com/melisbyndr/Go_League_Sim) · A football simulation built to practice Go, REST APIs, SQLite, and Monte Carlo methods.
