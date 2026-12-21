@@ -17,3 +17,4 @@ Electronics and communication engineering graduate from Istanbul Technical Unive
 ## Learning projects
 
 - [Go League Simulator](https://github.com/melisbyndr/Go_League_Sim) · A football simulation built to practice Go, REST APIs, SQLite, and Monte Carlo methods.
+- [Movie Script Sentiment Analysis](https://github.com/melisbyndr/Movie-Script-Sentiment-Analysis-via-Streamlit) · Explore scenes, characters, and dialogue in a synthetic screenplay with one command, `python run_demo.py`.
